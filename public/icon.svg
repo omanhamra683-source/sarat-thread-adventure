@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7d691" />
+      <stop offset="55%" stop-color="#f6efe2" />
+      <stop offset="100%" stop-color="#ead7b7" />
+    </linearGradient>
+    <linearGradient id="mtnBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b6b4a" />
+      <stop offset="100%" stop-color="#5c4028" />
+    </linearGradient>
+    <linearGradient id="mtnFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#337a55" />
+      <stop offset="100%" stop-color="#1f5238" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed rounded background suitable for safe zone scaling -->
+  <rect width="512" height="512" rx="108" fill="url(#skyGrad)" />
+
+  <!-- Decorative inner heritage border ring -->
+  <rect x="26" y="26" width="460" height="460" rx="88" fill="none" stroke="#b83227" stroke-width="10" opacity="0.22" />
+
+  <!-- Warm Omani mountain sun -->
+  <circle cx="256" cy="176" r="96" fill="#d99216" opacity="0.22" />
+  <circle cx="256" cy="176" r="64" fill="#e9ad32" />
+
+  <!-- Jabal al-Sarat mountain peaks -->
+  <path d="M52 348 L158 190 L238 292 L318 168 L458 348 Z" fill="url(#mtnBack)" stroke="#352014" stroke-width="8" stroke-linejoin="round" />
+  <!-- Terraced green mountain slope -->
+  <path d="M56 364 Q180 282 290 326 T456 344 L456 410 Q256 462 56 410 Z" fill="url(#mtnFront)" stroke="#352014" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- Heritage swirling spun wool thread arching across peaks -->
+  <path d="M122 332 C122 222 192 146 256 146 C320 146 392 220 388 332" fill="none" stroke="#fffdf8" stroke-width="16" stroke-linecap="round" />
+  <path d="M122 332 C122 222 192 146 256 146 C320 146 392 220 388 332" fill="none" stroke="#b83227" stroke-width="5" stroke-dasharray="16 14" stroke-linecap="round" />
+
+  <!-- Traditional Hand Spindle (المغزل اليدوي) in center -->
+  <g transform="translate(256 266)">
+    <!-- Vertical wooden shaft -->
+    <rect x="-12" y="-138" width="24" height="278" rx="12" fill="#6b4122" stroke="#352014" stroke-width="7" />
+    <!-- Top brass hook -->
+    <path d="M0 -140 C-18 -142 -18 -118 0 -114" fill="none" stroke="#f5c654" stroke-width="9" stroke-linecap="round" />
+    <!-- Wound pure wool yarn cone -->
+    <ellipse cx="0" cy="-16" rx="46" ry="74" fill="#fffdf8" stroke="#352014" stroke-width="8" />
+    <!-- Golden twisted spiral stripes -->
+    <path d="M-38 -40 Q0 -20 38 -40" fill="none" stroke="#d99216" stroke-width="7" stroke-linecap="round" />
+    <path d="M-42 -10 Q0 12 42 -10" fill="none" stroke="#b83227" stroke-width="7" stroke-linecap="round" />
+    <path d="M-38 20 Q0 40 38 20" fill="none" stroke="#286949" stroke-width="7" stroke-linecap="round" />
+    <!-- Wooden spinning whorl disc -->
+    <ellipse cx="0" cy="68" rx="92" ry="26" fill="#a66d37" stroke="#352014" stroke-width="8" />
+    <ellipse cx="0" cy="62" rx="84" ry="20" fill="#c98d4b" stroke="#352014" stroke-width="3" />
+    <!-- Traditional painted dots on whorl -->
+    <circle cx="-48" cy="62" r="9" fill="#b83227" stroke="#352014" stroke-width="3" />
+    <circle cx="0" cy="67" r="9" fill="#fffdf8" stroke="#352014" stroke-width="3" />
+    <circle cx="48" cy="62" r="9" fill="#286949" stroke="#352014" stroke-width="3" />
+  </g>
+</svg>
